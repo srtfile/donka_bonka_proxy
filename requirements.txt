@@ -1,0 +1,1 @@
+# donka_bonka_proxy uses Python standard library only — no pip installs needed
